@@ -1,0 +1,28 @@
+{
+  "name": "mitm-proxy",
+  "version": "1.0.0",
+  "description": "MITM Proxy for HTTPS interception - Authorized security testing only",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "mitm",
+    "proxy",
+    "https",
+    "interception",
+    "security",
+    "testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "node-forge": "^1.3.1",
+    "winston": "^3.11.0",
+    "commander": "^11.1.0",
+    "chalk": "^5.3.0"
+  }
+}
+

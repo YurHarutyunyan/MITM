@@ -1,0 +1,43 @@
+# Certificates and keys (NEVER commit these!)
+certs/
+*.pem
+*.key
+*.crt
+
+# Intercepted data
+intercepted_data.json
+*.log
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.node_repl_history
+*.tgz
+package-lock.json
+yarn.lock
+
+# Python (legacy)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
